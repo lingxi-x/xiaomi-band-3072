@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "com.lingxi.game3072",
+    "restype": "quick_app",
+    "name": "3072",
+    "description": "# 3072\n\n大众款2048玩腻了？欢迎来玩3072游戏!这是一款数字益智游戏，玩家需要通过滑动方块来合并相同数字的方块，直到得到一个3072的方块!",
+    "preview": [
+      "media/preview-01-gameplay.png",
+      "media/preview-02-directions.png",
+      "media/preview-03-merge.png",
+      "media/preview-04-win.png",
+      "media/preview-05-over.png"
+    ],
+    "icon": "media/icon-192x192.png",
+    "cover": "media/cover-1200x800.png",
+    "author": [
+      {
+        "name": "lingxi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "来点赞助吧",
+      "url": "https://afdian.com/a/lingxiwind",
+      "icon": "money-wavy"
+    }
+  ],
+  "downloads": {
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.lingxi.game3072.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.lingxi.game3072.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
